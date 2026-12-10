@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+<title id="title">MESSAGE PRIORITY</title><desc id="desc">Custom illustration for triage / signals.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#202321"/><stop offset="1" stop-color="#111312"/></linearGradient><radialGradient id="glow"><stop offset="0" stop-color="#c7a94f" stop-opacity=".18"/><stop offset="1" stop-color="#c7a94f" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="800" fill="url(#bg)"/><circle cx="940" cy="130" r="380" fill="url(#glow)"/><circle cx="190" cy="690" r="280" fill="url(#glow)"/>
+<path d="M65 90h1070M65 710h1070" stroke="#4b4a3f" stroke-width="2" opacity=".55"/>
+<rect x="180" y="190" width="500" height="330" rx="26" fill="#252626" stroke="#65604c" stroke-width="3"/><rect x="220" y="235" width="410" height="48" rx="12" fill="#35352f"/><circle cx="250" cy="259" r="9" fill="#f2d36c"/><rect x="275" y="251" width="230" height="15" rx="7" fill="#a8a394"/><rect x="220" y="310" width="410" height="48" rx="12" fill="#303332"/><circle cx="250" cy="334" r="9" fill="#d98b69"/><rect x="275" y="326" width="190" height="15" rx="7" fill="#a8a394"/><rect x="220" y="385" width="410" height="48" rx="12" fill="#303332"/><circle cx="250" cy="409" r="9" fill="#8cae9c"/><rect x="275" y="401" width="260" height="15" rx="7" fill="#a8a394"/><path d="M760 250h210v220H760z" fill="#202321" stroke="#8a7948" stroke-width="3"/><path d="M800 300h130M800 350h90M800 400h110" stroke="#f2d36c" stroke-width="12" stroke-linecap="round"/><path d="M710 355l50 0" stroke="#f2d36c" stroke-width="7" stroke-linecap="round"/>
+<text x="72" y="105" fill="#f2d36c" font-family="Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="7">ADITI CHOUDHURY  /  AI PROJECTS</text>
+<text x="72" y="685" fill="#f6f3e8" font-family="Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="2">MESSAGE PRIORITY</text>
+<text x="75" y="735" fill="#aaa38f" font-family="Arial, sans-serif" font-size="22" letter-spacing="5">TRIAGE / SIGNALS</text>
+</svg>
