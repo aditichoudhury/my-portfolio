@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aditi Choudhury | AI Engineer Portfolio</title>
+
+  <!--
+    - favicon
+  -->
+    <link rel="icon" href="./assets/images/favicon.svg" type="image/svg+xml">  
+  
+
+  <!--
+    - custom css link
+  -->
+  <meta name="description" content="Aditi Choudhury is an AI-focused computer science student building Generative AI, LLM, RAG and applied AI projects.">
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <!--
+    - google font link
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Add EmailJS library to your HTML -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js"></script>
+  
+</head>
+
+<body>
+
+  <!--
+    - #MAIN
+  -->
+
+  <main>
+
+    <!--
+      - #SIDEBAR
+    -->
+
+    <aside class="sidebar" data-sidebar>
+      <div class="sidebar-info">
+
+        <figure class="avatar-box">
+          <img src="./assets/images/aditi-illustrated-avatar.png" alt="Aditi Choudhury" width="80" data-avatar-image>
+          <span class="avatar-fallback" data-avatar-fallback aria-hidden="true">AC</span>
+        </figure>
+
+        <div class="info-content">
+          <h1 class="name" title="Aditi Choudhury">Aditi Choudhury</h1>
+
+          <p class="title">AI Engineer</p>
+        </div>
+
+        <button class="info_more-btn" data-sidebar-btn>
+          <span>Show Contacts</span>
+
+          <ion-icon name="chevron-down"></ion-icon>
+        </button>
+
+      </div>
+
+      <div class="sidebar-info_more">
+
+        <div class="separator"></div>
+
+        <ul class="contacts-list">
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="mail-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Email</p>
+
+              <a href="https://mail.google.com/mail/?view=cm&fs=1&to=aditichoudhury062@gmail.com&su=Subject&body=Message" class="contact-link">aditichoudhury062@gmail.com</a>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="location-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Location</p>
+
+              <address>Bhubaneswar, Odisha, India</address>
+            </div>
+
+          </li>
+
+        </ul>
+
+        <div class="separator"></div>
+
+        <ul class="social-list">
+
+          <li class="social-item">
+            <a href="https://www.linkedin.com/in/aditi-choudhury-/" class="social-link">
+              <ion-icon name="logo-linkedin"></ion-icon>
+            </a>
+          </li>
+
+          <li class="social-item">
+            <a href="https://github.com/aditichoudhury" class="social-link">
+              <ion-icon name="logo-github"></ion-icon>
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+    </aside>
+
+
+
+
+
+    <!--
+      - #main-content
+    -->
+
+    <div class="main-content">
+
+      <!--
+        - #NAVBAR
+      -->
+
+      <nav class="navbar">
+
+        <ul class="navbar-list">
+
+          <li class="navbar-item">
+            <button class="navbar-link  active" data-nav-link>About</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Resume</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Portfolio</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Contact</button>
+          </li>
+
+        </ul>
+
+      </nav>
+
+
+
+
+
+      <!--
+        - #ABOUT
+      -->
+
+      <article class="about  active" data-page="about">
+
+        <header>
+          <h2 class="h2 article-title">About me</h2>
+        </header>
+
+        <section class="about-text">
+          <p>
+            I’m a Computer Science and Engineering student focused on AI engineering and building practical AI-powered applications. My work and learning cover Generative AI, large language models, Retrieval-Augmented Generation (RAG), natural language processing, computer vision, and AI application development.
+          </p>
+
+          <p>
+            I enjoy turning ideas into useful software — from document question-answering and message-triage systems to AI chatbots and intelligent applications. I work with Python, PyTorch, Hugging Face, vector databases, LangChain, and FastAPI. I’m especially interested in opportunities as an Applied AI Engineer, Generative AI Engineer, LLM Engineer, RAG Engineer, or AI Agent Developer.
+          </p>
+        </section>
+
+
+        <!--
+          - service
+        -->
+
+        <section class="service">
+
+          <h3 class="h3 service-title">What I'm Doing</h3>
+
+          <ul class="service-list">
+
+            <li class="service-item">
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-app.svg" alt="Generative AI icon" width="40">
+              </div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Generative AI &amp; LLMs</h4>
+                <p class="service-item-text">Exploring transformer models, prompt engineering, model fine-tuning, and LLM-powered applications.</p>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-design.svg" alt="RAG and semantic search icon" width="40">
+              </div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">RAG &amp; Semantic Search</h4>
+                <p class="service-item-text">Building document-grounded question-answering workflows with embeddings, retrieval, and vector databases.</p>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-dev.svg" alt="AI agents and applications icon" width="40">
+              </div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">AI Agents &amp; Applications</h4>
+                <p class="service-item-text">Developing practical AI workflows and application backends using Python, LangChain, Claude, and FastAPI.</p>
+              </div>
+            </li>
+
+            <li class="service-item">
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-photo.svg" alt="NLP and computer vision icon" width="40">
+              </div>
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">NLP &amp; Computer Vision</h4>
+                <p class="service-item-text">Working with language and image-based AI tasks, including text processing, classification, and visual recognition.</p>
+              </div>
+            </li>
+
+          </ul>
+
+        </section>
+
+
+       
+        <!--
+          - testimonials modal
+        -->
+
+        <div class="modal-container" data-modal-container>
+
+          <div class="overlay" data-overlay></div>
+
+          <section class="testimonials-modal">
+
+            <button class="modal-close-btn" data-modal-close-btn>
+              <ion-icon name="close-outline"></ion-icon>
+            </button>
+
+          </section>
+
+        </div>
+
+      </article>
+
+      <!--
+        - #RESUME
+      -->
+
+      <article class="resume" data-page="resume">
+
+        <header>
+          <h2 class="h2 article-title">Resume</h2>
+        </header>
+
+        <section class="timeline">
+
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="book-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3">Education</h3>
+          </div>
+
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">GITA Autonomous College</h4>
+
+              <span>2023 — 2027</span>
+
+              <p class="timeline-text">
+                Bachelor of Technology in Computer Science and Engineering.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Prananath H S School</h4>
+
+              <span>2021 — 2023</span>
+
+              <p class="timeline-text">
+                Higher Secondary Education (+2)
+              </p>
+
+            </li>
+
+          </ol>
+
+        </section>
+
+        <section class="timeline">
+
+          <div class="title-wrapper">
+            <div class="icon-box"><ion-icon name="briefcase-outline"></ion-icon></div>
+            <h3 class="h3">Experience</h3>
+          </div>
+
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">AI Intern — Generative AI, Deep Learning &amp; Language Models</h4>
+              <span>AICTE – EduSkills Virtual Internship Program | Jun 2026 — Aug 2026</span>
+              <p class="timeline-text">Completed an 8-week structured program covering PyTorch fundamentals, transformer architectures, and LoRA/QLoRA fine-tuning. Built and trained neural networks, worked with Hugging Face pre-trained models, and implemented RAG pipelines using FAISS, Chroma, and Pinecone. Delivered a domain-specific RAG assistant as the capstone project.</p>
+            </li>
+
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Python Full Stack Intern</h4>
+              <span>OCAC Training Center, Bhubaneswar | Jul 2025 — Jun 2026</span>
+              <p class="timeline-text">Developed web-based applications including a Task Management System, Calculator, Weather Forecasting App, Library Management System, and Quiz Application. Gained hands-on experience with full-stack development, database integration, REST APIs, and responsive user interfaces.</p>
+            </li>
+
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">Machine Learning Intern</h4>
+              <span>Prodigy InfoTech, Remote | Jul 2024 — Aug 2024</span>
+              <p class="timeline-text">Built an image-classification model using Support Vector Machines (SVM) to distinguish cats from dogs on a Kaggle dataset. Worked through data preprocessing, model training, and performance evaluation using Python, scikit-learn, and Jupyter Notebook.</p>
+            </li>
+          </ol>
+
+        </section>
+
+          <section class="skill">
+            <h3 class="h3 skills-title">Technical Skills</h3>
+
+            <div class="skill-category">
+              <h4 class="h4 category-title">Programming</h4>
+              <ul class="skill-tags content-card">
+                <li>Python</li><li>SQL</li><li>C++ (Basic)</li><li>Object-Oriented Programming</li><li>Git</li>
+              </ul>
+            </div>
+
+            <div class="skill-category">
+              <h4 class="h4 category-title">AI &amp; Machine Learning</h4>
+              <ul class="skill-tags content-card">
+                <li>Scikit-learn</li><li>PyTorch</li><li>Deep Learning</li><li>Supervised &amp; Unsupervised Learning</li><li>Random Forest</li><li>SVM</li><li>Model Evaluation</li>
+              </ul>
+            </div>
+
+            <div class="skill-category">
+              <h4 class="h4 category-title">Mathematics &amp; Statistics</h4>
+              <ul class="skill-tags content-card">
+                <li>Probability</li><li>Descriptive Statistics</li><li>Statistical Analysis</li><li>Correlation</li><li>Regression</li>
+              </ul>
+            </div>
+
+            <div class="skill-category">
+              <h4 class="h4 category-title">Data Analysis</h4>
+              <ul class="skill-tags content-card">
+                <li>Pandas</li><li>NumPy</li><li>Data Cleaning</li><li>Data Preprocessing</li><li>Feature Engineering</li><li>Data Quality</li><li>PII Masking</li>
+              </ul>
+            </div>
+
+            <div class="skill-category">
+              <h4 class="h4 category-title">AI, NLP &amp; Retrieval</h4>
+              <ul class="skill-tags content-card">
+                <li>Transformers</li><li>NLP</li><li>Computer Vision</li><li>LLMs</li><li>Prompt Engineering</li><li>RAG</li><li>LangChain</li><li>Claude</li><li>FAISS</li><li>Chroma</li><li>Pinecone</li><li>Vector Embeddings</li><li>Semantic Search</li><li>Hugging Face</li>
+              </ul>
+            </div>
+
+            <div class="skill-category">
+              <h4 class="h4 category-title">APIs &amp; Backend</h4>
+              <ul class="skill-tags content-card">
+                <li>FastAPI</li><li>REST APIs</li><li>Flask</li><li>PostgreSQL</li><li>SQLAlchemy</li><li>Render</li><li>Hugging Face Spaces</li><li>GitHub Pages</li>
+              </ul>
+            </div>
+          </section>
+
+      </article>
+
+      <!--
+        - #PORTFOLIO
+      -->
+
+      <article class="portfolio" data-page="portfolio">
+        <header>
+          <h2 class="h2 article-title">AI &amp; Engineering Projects</h2>
+        </header>
+
+        <section class="projects">
+          <ul class="filter-list">
+            <li class="filter-item"><button class="active" data-filter-btn>All</button></li>
+            <li class="filter-item"><button data-filter-btn>AI Applications</button></li>
+            <li class="filter-item"><button data-filter-btn>Generative AI</button></li>
+            <li class="filter-item"><button data-filter-btn>Machine Learning</button></li>
+            <li class="filter-item"><button data-filter-btn>Data Analysis</button></li>
+            <li class="filter-item"><button data-filter-btn>Software Development</button></li>
+          </ul>
+
+          <div class="filter-select-box">
+            <button class="filter-select" data-select aria-expanded="false">
+              <div class="select-value" data-selecct-value>All</div>
+              <div class="select-icon"><ion-icon name="chevron-down"></ion-icon></div>
+            </button>
+            <ul class="select-list">
+              <li class="select-item"><button data-select-item>All</button></li>
+              <li class="select-item"><button data-select-item>AI Applications</button></li>
+              <li class="select-item"><button data-select-item>Generative AI</button></li>
+              <li class="select-item"><button data-select-item>Machine Learning</button></li>
+              <li class="select-item"><button data-select-item>Data Analysis</button></li>
+              <li class="select-item"><button data-select-item>Software Development</button></li>
+            </ul>
+          </div>
+
+          <ul class="project-list">
+            <li class="project-item active" data-filter-item data-category="ai applications">
+              <a href="https://github.com/aditichoudhury/kastack-message-triage-2" target="_blank" rel="noopener noreferrer" aria-label="Open KaStack Message Triage 2 GitHub repository">
+                <figure class="project-img">
+                  <div class="project-item-icon-box"><ion-icon name="logo-github"></ion-icon></div>
+                  <img src="./assets/images/project-thumbnails/kastack-triage-2.svg" alt="KaStack Message Triage 2 project illustration" loading="lazy">
+                </figure>
+                <h3 class="project-title">KaStack Message Triage 2</h3>
+                <p class="project-category">AI Applications</p>
+                <p class="project-description">Prioritized message workflows and structured information extraction.</p>
+              </a>
+            </li>
+            <li class="project-item active" data-filter-item data-category="ai applications">
+              <a href="https://github.com/aditichoudhury/kastack-message-triage" target="_blank" rel="noopener noreferrer" aria-label="Open KaStack Message Triage GitHub repository">
+                <figure class="project-img">
+                  <div class="project-item-icon-box"><ion-icon name="logo-github"></ion-icon></div>
+                  <img src="./assets/images/project-thumbnails/kastack-triage.svg" alt="KaStack Message Triage project illustration" loading="lazy">
+                </figure>
+                <h3 class="project-title">KaStack Message Triage</h3>
+                <p class="project-category">AI Applications</p>
+                <p class="project-description">Message classification, task extraction, and sensitive-data handling.</p>
+              </a>
+            </li>
+            <li class="project-item active" data-filter-item data-category="ai applications">
+              <a href="https://github.com/aditichoudhury/earlycheck-app" target="_blank" rel="noopener noreferrer" aria-label="Open EarlyCheck App GitHub repository">
+                <figure class="project-img">
+                  <div class="project-item-icon-box"><ion-icon name="logo-github"></ion-icon></div>
+                  <img src="./assets/images/project-thumbnails/earlycheck.svg" alt="EarlyCheck App project illustration" loading="lazy">
+                </figure>
+                <h3 class="project-title">EarlyCheck App</h3>
+                <p class="project-category">AI Applications</p>
+                <p class="project-description">An early-check application focused on an AI-assisted user workflow.</p>
+              </a>
+            </li>
+            <li class="project-item active" data-filter-item data-category="generative ai">
+              <a href="https://github.com/aditichoudhury/rag-document-qa" target="_blank" rel="noopener noreferrer" aria-label="Open RAG Document Q&amp;A GitHub repository">
+                <figure class="project-img">
+                  <div class="project-item-icon-box"><ion-icon name="logo-github"></ion-icon></div>
+                  <img src="./assets/images/project-thumbnails/rag-document-qa.svg" alt="RAG Document Q&amp;A project illustration" loading="lazy">
+                </figure>
+                <h3 class="project-title">RAG Document Q&amp;A</h3>
+                <p class="project-category">Generative AI</p>
+                <p class="project-description">Ask questions about documents with retrieval and source-grounded answers.</p>
+              </a>
+            </li>
+            <li class="project-item active" data-filter-item data-category="generative ai">
+              <a href="https://github.com/aditichoudhury/AI_chatbot_with_visualization" target="_blank" rel="noopener noreferrer" aria-label="Open AI Chatbot with Visualization GitHub repository">
+                <figure class="project-img">
+                  <div class="project-item-icon-box"><ion-icon name="logo-github"></ion-icon></div>
+                  <img src="./assets/images/project-thumbnails/ai-chatbot-visualization.svg" alt="AI Chatbot with Visualization project illustration" loading="lazy">
+                </figure>
+                <h3 class="project-title">AI Chatbot with Visualization</h3>
+                <p class="project-category">Generative AI</p>
+                <p class="project-description">An AI chatbot experience paired with visual explanations and outputs.</p>
+              </a>
+            </li>
+            <li class="project-item active" data-filter-item data-category="ai applications">
+              <a href="https://github.com/aditichoudhury/Autocorrect-Keyboard" target="_blank" rel="noopener noreferrer" aria-label="Open Autocorrect Keyboard GitHub repository">
+                <figure class="project-img">
+                  <div class="project-item-icon-box"><ion-icon name="logo-github"></ion-icon></div>
+                  <img src="./assets/images/project-thumbnails/autocorrect-keyboard.svg" alt="Autocorrect Keyboard project illustration" loading="lazy">
+                </figure>
+                <h3 class="project-title">Autocorrect Keyboard</h3>
+                <p class="project-category">AI Applications</p>
+                <p class="project-description">A text-correction project exploring NLP-based writing assistance.</p>
+              </a>
+            </li>
+            <li class="project-item active" data-filter-item data-category="machine learning">
+              <a href="https://github.com/aditichoudhury/Retail_Customer_Segmentation" target="_blank" rel="noopener noreferrer" aria-label="Open Retail Customer Segmentation GitHub repository">
+                <figure class="project-img">
+                  <div class="project-item-icon-box"><ion-icon name="logo-github"></ion-icon></div>
+                  <img src="./assets/images/project-thumbnails/retail-segmentation.svg" alt="Retail Customer Segmentation project illustration" loading="lazy">
+                </figure>
+                <h3 class="project-title">Retail Customer Segmentation</h3>
+                <p class="project-category">Machine Learning</p>
+                <p class="project-description">Customer grouping and pattern discovery using segmentation methods.</p>
+              </a>
+            </li>
+            <li class="project-item active" data-filter-item data-category="data analysis">
+              <a href="https://github.com/aditichoudhury/store_sales_profit_analysis" target="_blank" rel="noopener noreferrer" aria-label="Open Store Sales &amp; Profit Analysis GitHub repository">
+                <figure class="project-img">
+                  <div class="project-item-icon-box"><ion-icon name="logo-github"></ion-icon></div>
+                  <img src="./assets/images/project-thumbnails/store-sales-profit.svg" alt="Store Sales &amp; Profit Analysis project illustration" loading="lazy">
+                </figure>
+                <h3 class="project-title">Store Sales &amp; Profit Analysis</h3>
+                <p class="project-category">Data Analysis</p>
+                <p class="project-description">Exploring sales and profit patterns through data analysis.</p>
+              </a>
+            </li>
+            <li class="project-item active" data-filter-item data-category="software development">
+              <a href="https://github.com/aditichoudhury/Decentralized-voting-system" target="_blank" rel="noopener noreferrer" aria-label="Open Decentralized Voting System GitHub repository">
+                <figure class="project-img">
+                  <div class="project-item-icon-box"><ion-icon name="logo-github"></ion-icon></div>
+                  <img src="./assets/images/project-thumbnails/decentralized-voting.svg" alt="Decentralized Voting System project illustration" loading="lazy">
+                </figure>
+                <h3 class="project-title">Decentralized Voting System</h3>
+                <p class="project-category">Software Development</p>
+                <p class="project-description">A software project focused on decentralized voting workflows.</p>
+              </a>
+            </li>
+            <li class="project-item active" data-filter-item data-category="machine learning">
+              <a href="https://github.com/aditichoudhury/House-Price-Predictions" target="_blank" rel="noopener noreferrer" aria-label="Open House Price Predictions GitHub repository">
+                <figure class="project-img">
+                  <div class="project-item-icon-box"><ion-icon name="logo-github"></ion-icon></div>
+                  <img src="./assets/images/project-thumbnails/house-price-predictions.svg" alt="House Price Predictions project illustration" loading="lazy">
+                </figure>
+                <h3 class="project-title">House Price Predictions</h3>
+                <p class="project-category">Machine Learning</p>
+                <p class="project-description">A predictive modelling project for estimating house prices.</p>
+              </a>
+            </li>
+          </ul>
+        </section>
+      </article>
+
+      <!--
+        - #CONTACT
+      -->
+
+      <article class="contact" data-page="contact">
+
+        <header>
+          <h2 class="h2 article-title">Contact</h2>
+        </header>
+
+        <section class="mapbox" data-mapbox>
+          <figure>
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d119743.52297962956!2d85.82045315!3d20.300884149999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a1909d2d5170aa5%3A0xfc580e2b68b33fa8!2sBhubaneswar%2C%20Odisha!5e0!3m2!1sen!2sin!4v1735404092828!5m2!1sen!2sin"
+              width="400"
+              height="300"
+              loading="lazy">
+            </iframe>
+          </figure>
+          
+          
+        </section>
+
+        <section class="contact-form">
+          <h3 class="h3 form-title">Contact Form</h3>
+          <form id="contact-form" class="form">
+            <div class="input-wrapper">
+              <input
+                type="text"
+                name="from_name"
+                id="fullname"
+                class="form-input"
+                placeholder="Full name"
+                required
+              />
+              <input
+                type="email"
+                name="reply_to"
+                id="email"
+                class="form-input"
+                placeholder="Email address"
+                required
+              />
+            </div>
+            <textarea
+              name="message"
+              id="message"
+              class="form-input"
+              placeholder="Your Message"
+              required
+            ></textarea>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            <button class="form-btn" type="submit" data-form-btn disabled>
+              <ion-icon name="paper-plane"></ion-icon>
+              <span>Send Message</span>
+            </button>
+          </form>
+        </section>
+        
+        
+      </article>
+
+    </div>
+
+  </main>
+
+
+
+
+
+
+  <!--
+    - custom js link
+  -->
+  <script src="./assets/js/script.js" defer></script>
+
+  <!--
+    - ionicon link
+  -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>
